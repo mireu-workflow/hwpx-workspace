@@ -9,11 +9,11 @@ Google Workspace 부가기능입니다. `limmireu1214@gmail.com` 계정에 배�
 | Cloud Run | `https://hwpx-bridge-450173490971.asia-northeast3.run.app` |
 | 부가기능 배포 | `projects/450173490971/deployments/hwpx-bridge` |
 | 설치 상태 | `installed: true` |
-| 홈페이지 | `https://storage.googleapis.com/hwpx-bridge-assets-450173490971/index.html` |
-| 로고 | `https://storage.googleapis.com/hwpx-bridge-assets-450173490971/logo.png` |
-| 개인정보 | `https://storage.googleapis.com/hwpx-bridge-assets-450173490971/privacy.html` |
-| 이용 조건 | `https://storage.googleapis.com/hwpx-bridge-assets-450173490971/terms.html` |
-| 고객 지원 | `https://storage.googleapis.com/hwpx-bridge-assets-450173490971/support.html` |
+| 홈페이지 | `https://hwpx.none-labs.dev/` |
+| 로고 | `https://hwpx.none-labs.dev/logo.png` |
+| 개인정보 | `https://hwpx.none-labs.dev/privacy.html` |
+| 이용 조건 | `https://hwpx.none-labs.dev/terms.html` |
+| 고객 지원 | `https://hwpx.none-labs.dev/support.html` |
 
 Docs 또는 Drive 사이드 패널에서 **HWPX Bridge**를 엽니다. Google 문서는 HWPX로 저장하고, HWPX는 Google 문서로 가져옵니다. HWPX 변환은 컨테이너 안의 rhwp 0.9.2가 수행합니다.
 
