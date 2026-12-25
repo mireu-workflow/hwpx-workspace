@@ -88,7 +88,24 @@ Google Cloud Console → **API 및 서비스 → 사용 설정된 API 및 서비
 - **저장**
 
 ### 2-2. 스토어 등록정보 (Store Listing)
-- **언어**: 한국어 (기본)
+
+#### 앱 세부정보 (언어: Korean)
+- **언어**: `Korean`
+- **애플리케이션 이름**: `HWPX Bridge` (또는 `hwpx-bridge`)
+- **짧은 설명** (80자 이내):
+  > Google 문서와 한글 표준 포맷(HWPX)을 사이드 패널에서 간편하게 양방향 변환하는 부가기능입니다.
+- **세부 설명**:
+  > **HWPX Bridge**는 Google Docs와 Google Drive에서 한글 표준 문서 포맷(HWPX)을 별도 프로그램 설치 없이 간편하게 변환할 수 있는 Google Workspace 부가기능입니다.
+  >
+  > **주요 기능**
+  > - **Google 문서 → HWPX 저장**: 편집 중인 Google 문서를 `.hwpx` 파일로 변환하여 Google Drive에 바로 저장합니다.
+  > - **HWPX → Google 문서 가져오기**: Google Drive에 저장된 `.hwpx` 파일을 Google 문서로 변환해 즉시 편집할 수 있습니다.
+  > - **최소 권한 및 메모리 내 처리**: `drive.file`, `drive.install` 권한만 요청하며, 사용자가 선택한 파일만 메모리 내에서 변환한 뒤 외부 서버에 보관하지 않습니다.
+  >
+  > **참고 사항**
+  > - HWPX 파싱 및 생성은 오픈소스 `rhwp` 엔진을 사용합니다.
+  > - 문단, 기본 서식, 단순 표 이외의 특수 개체나 복잡한 레이아웃은 변환 과정에서 일부 생략될 수 있으므로 제출 전 결과 파일을 확인해 주세요.
+
 - **카테고리**: 생산성 / 문서 도구
 - **그래픽 에셋 업로드** (`deploy/assets/`):
   - 애플리케이션 아이콘: `icon-32.png`, `icon-48.png`, `icon-96.png`, `icon-128.png`
