@@ -4,3 +4,7 @@
 *.docx
 .env
 deploy/deployment.json
+
+# Internal docs & generated deployment manifest
+docs/
+deploy/deployment.json

@@ -1,22 +1,25 @@
 # HWPX Bridge
 
-Google Workspace 부가기능입니다. `limmireu1214@gmail.com` 계정에 배포 `hwpx-bridge`가 설치되어 있습니다.
+Google Docs 및 Google Drive 사이드 패널에서 **Google 문서 ↔ HWPX** 양방향 변환을 제공하는 Google Workspace 부가기능입니다.
 
 | 항목 | 값 |
 | --- | --- |
-| 프로젝트 | `optimum-treat-517613-b5` (`Google Docs 2 rhwp`, `#450173490971`) |
-| 리전 | `asia-northeast3` |
-| Cloud Run | `https://hwpx-bridge-450173490971.asia-northeast3.run.app` |
-| 부가기능 배포 | `projects/450173490971/deployments/hwpx-bridge` |
-| 설치 상태 | `installed: true` |
 | 홈페이지 | `https://hwpx.none-labs.dev/` |
-| 로고 | `https://hwpx.none-labs.dev/logo.png` |
-| 개인정보 | `https://hwpx.none-labs.dev/privacy.html` |
-| 이용 조건 | `https://hwpx.none-labs.dev/terms.html` |
+| 개인정보 처리방침 | `https://hwpx.none-labs.dev/privacy.html` |
+| 이용약관 | `https://hwpx.none-labs.dev/terms.html` |
 | 고객 지원 | `https://hwpx.none-labs.dev/support.html` |
 
-Docs 또는 Drive 사이드 패널에서 **HWPX Bridge**를 엽니다. Google 문서는 HWPX로 저장하고, HWPX는 Google 문서로 가져옵니다. HWPX 변환은 컨테이너 안의 rhwp 0.9.2가 수행합니다.
+## 주요 기능
+- **Google 문서 → HWPX 저장**: 편집 중인 Google 문서를 `.hwpx` 파일로 변환하여 Google Drive에 저장합니다.
+- **HWPX → Google 문서 가져오기**: Google Drive의 `.hwpx` 파일을 Google 문서로 변환합니다.
+- HWPX 파싱 및 생성은 컨테이너 내 `rhwp` 엔진이 수행합니다.
 
-Cloud Run은 최소 인스턴스 0, 최대 2, CPU 1, 메모리 1GiB입니다. 월 1만 요청·요청당 8초를 기준으로 하면 Cloud Run 무료 구간에 들어갑니다. 호출은 Marketplace 부가기능 서비스 계정만 할 수 있습니다.
+## 배포 방법
+```bash
+GCP_PROJECT_ID="<YOUR_GCP_PROJECT_ID>" \
+GCP_REGION="asia-northeast3" \
+./deploy/marketplace.sh
+```
 
-Google Workspace Marketplace의 공개 스토어 목록은 배포 API에 게시 동작이 없습니다. 공개 검색 목록은 Cloud Console의 Google Workspace Marketplace SDK 스토어 등록정보에서 게시합니다.
+- Cloud Run은 최소 인스턴스 `0`, 최대 `2`, CPU `1`, 메모리 `1GiB`로 구성되어 요청 시에만 동작합니다.
+- 호출은 Google Workspace Add-ons 공식 서비스 계정의 `SYSTEM_ID_TOKEN` 인증으로만 허용됩니다.
