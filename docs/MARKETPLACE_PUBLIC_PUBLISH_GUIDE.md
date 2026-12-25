@@ -11,12 +11,12 @@
 
 ## 0단계: 배포 현황 및 공개 URL (완료)
 
-### GitHub Pages 공개 URL (`hwpx.none-labs.dev`)
-- **홈페이지**: `https://hwpx.none-labs.dev/`
-- **개인정보처리방침**: `https://hwpx.none-labs.dev/privacy.html`
-- **이용약관**: `https://hwpx.none-labs.dev/terms.html`
-- **고객 지원**: `https://hwpx.none-labs.dev/support.html`
-- **로고/아이콘**: `https://hwpx.none-labs.dev/logo.png` (`icon-32.png`, `icon-48.png`, `icon-96.png`, `icon-128.png`)
+### GitHub Pages 공개 URL (`.github/workflows/deploy-pages.yml`)
+- **홈페이지**: `https://mireu-workflow.github.io/hwpx-workspace/`
+- **개인정보처리방침**: `https://mireu-workflow.github.io/hwpx-workspace/privacy.html`
+- **이용약관**: `https://mireu-workflow.github.io/hwpx-workspace/terms.html`
+- **고객 지원**: `https://mireu-workflow.github.io/hwpx-workspace/support.html`
+- **로고/아이콘**: `https://mireu-workflow.github.io/hwpx-workspace/logo.png` (`icon-32.png`, `icon-48.png`, `icon-96.png`, `icon-128.png`)
 
 ### GCP 사용 서비스 (`optimum-treat-517613-b5`)
 | 구분 | 서비스 | 용도 |
@@ -51,10 +51,10 @@ Google Cloud Console → **API 및 서비스 → Google 인증 플랫폼 (Google
 - **앱 이름**: `HWPX Bridge`
 - **앱 로고**: `deploy/assets/icon-128.png` 업로드
 - **앱 도메인**:
-  - 애플리케이션 홈페이지: `https://hwpx.none-labs.dev/`
-  - 개인정보처리방침 링크: `https://hwpx.none-labs.dev/privacy.html`
-  - 서비스 약관 링크: `https://hwpx.none-labs.dev/terms.html`
-- **승인된 도메인 (Authorized domains)**: `none-labs.dev`
+  - 애플리케이션 홈페이지: `https://mireu-workflow.github.io/hwpx-workspace/`
+  - 개인정보처리방침 링크: `https://mireu-workflow.github.io/hwpx-workspace/privacy.html`
+  - 서비스 약관 링크: `https://mireu-workflow.github.io/hwpx-workspace/terms.html`
+- **승인된 도메인 (Authorized domains)**: `github.io` (또는 커스텀 도메인 연결 시 해당 루트 도메인)
 - **저장**
 
 ### 1-3. 데이터 액세스 (Data Access / Scopes)
@@ -83,7 +83,7 @@ Google Cloud Console → **API 및 서비스 → 사용 설정된 API 및 서비
   - `https://www.googleapis.com/auth/drive.install`
 - **개발자 정보**:
   - 개발자 이름: `Mireu Workflow`
-  - 개발자 웹사이트 URL: `https://hwpx.none-labs.dev/`
+  - 개발자 웹사이트 URL: `https://mireu-workflow.github.io/hwpx-workspace/`
   - 개발자 이메일: `limmireu1214@gmail.com`
 - **저장**
 
@@ -112,7 +112,7 @@ Google Cloud Console → **API 및 서비스 → 사용 설정된 API 및 서비
   - 카드 배너: `banner-220x140.png`
   - 스크린샷: `screenshot-1280x800.png`
 - **URL 입력**:
-  - 서비스 약관 URL: `https://hwpx.none-labs.dev/terms.html`
-  - 개인정보처리방침 URL: `https://hwpx.none-labs.dev/privacy.html`
-  - 지원 URL: `https://hwpx.none-labs.dev/support.html`
+  - 서비스 약관 URL: `https://mireu-workflow.github.io/hwpx-workspace/terms.html`
+  - 개인정보처리방침 URL: `https://mireu-workflow.github.io/hwpx-workspace/privacy.html`
+  - 지원 URL: `https://mireu-workflow.github.io/hwpx-workspace/support.html`
 - **저장 → 게시 (Publish)** 클릭 → Google 심사(통상 3~5영업일) 완료 시 공개 스토어에 등록됩니다.
