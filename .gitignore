@@ -1,0 +1,6 @@
+/hwpxbridge
+*.hwpx
+*.hml
+*.docx
+.env
+deploy/deployment.json

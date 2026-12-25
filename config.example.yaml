@@ -1,0 +1,46 @@
+listenAddr: ":8080"
+publicBaseURL: ""
+rhwpBin: "rhwp"
+rhwpTimeout: 120s
+authMode: iam
+oauthRedirectURL: ""
+oauthAuthURL: "https://accounts.google.com/o/oauth2/v2/auth"
+oauthTokenURL: "https://oauth2.googleapis.com/token"
+driveAPIBase: "https://www.googleapis.com/drive/v3"
+driveUploadBase: "https://www.googleapis.com/upload/drive/v3"
+docsMime: "application/vnd.google-apps.document"
+docxMime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+hwpxMime: "application/vnd.hancom.hwpx"
+hwpxExtraMimes:
+  - application/haansofthwpx
+  - application/x-hwpx
+  - application/hwp+zip
+hwpxExtension: ".hwpx"
+hmlExtension: ".hml"
+docxExtension: ".docx"
+tempPrefix: "hwpxbridge-"
+logLevel: info
+httpTimeout: 60s
+oauthScopes:
+  - https://www.googleapis.com/auth/drive.file
+  - https://www.googleapis.com/auth/drive.install
+hml:
+  version: "2.91"
+  subVersion: "10.0.0.0"
+  hangulFont: "함초롬돋움"
+  latinFont: "함초롬돋움"
+  langId: "1042"
+  charHeight: 1000
+  heading1Height: 1600
+  heading2Height: 1400
+  heading3Height: 1200
+  pageWidth: 59528
+  pageHeight: 84188
+  marginLeft: 8504
+  marginRight: 8504
+  marginTop: 5668
+  marginBottom: 4252
+  marginHeader: 4252
+  marginFooter: 4252
+  lineSpacing: 160
+  shadeNone: "4294967295"
